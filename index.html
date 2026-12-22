@@ -20,13 +20,18 @@
         <img src="assets/logo.svg" alt="" width="40" height="40" />
         <span>Sousa Santos Logic<small>SS KeyMouse Pro</small></span>
       </a>
-      <nav class="nav-links" aria-label="Principal">
-        <a class="hide-sm" href="guia/">Guias</a>
-        <a class="hide-sm" href="#dicas">Dicas</a>
-        <a class="hide-sm" href="#recursos">Recursos</a>
-        <a class="hide-sm" href="#como">Como funciona</a>
-        <a class="hide-sm" href="#planos">Planos</a>
-        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.sousasantoslogic.sspro" rel="noopener" target="_blank">Baixar na Play</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+      <nav class="nav-links" id="site-nav" aria-label="Principal">
+        <a href="guia/">Guias</a>
+        <a href="#dicas">Dicas</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#como">Como funciona</a>
+        <a href="#planos">Planos</a>
+        <a class="btn btn-primary nav-cta" href="https://play.google.com/store/apps/details?id=com.sousasantoslogic.sspro" rel="noopener" target="_blank">Baixar na Play</a>
       </nav>
     </div>
   </header>
@@ -34,7 +39,7 @@
   <main>
     <section class="hero">
       <div class="container hero-grid">
-        <div>
+        <div class="hero-copy">
           <div class="eyebrow">Mapper Android · 50 mil+ downloads</div>
           <h1>Teclado e mouse no celular, com a precisão que o <span class="grad">jogo pede</span>.</h1>
           <p class="lead">O SS KeyMouse Pro mapeia teclas e botões do mouse para toques na tela. HUD flutuante, analógico WASD e visão FPS — feito para quem joga sério no Android.</p>
@@ -68,21 +73,40 @@
 
     <section id="recursos">
       <div class="container">
-        <h2 class="section-title">Feito para jogar com controle de verdade</h2>
-        <p class="section-sub">Menos toque improvisado na tela. Mais resposta, atalho e mira com o setup que você já conhece.</p>
+        <div class="section-head">
+          <p class="section-kicker">Recursos</p>
+          <h2 class="section-title">Feito para jogar com controle de verdade</h2>
+          <p class="section-sub">Menos toque improvisado na tela. Mais resposta, atalho e mira com o setup que você já conhece.</p>
+        </div>
         <div class="grid-3">
           <article class="card">
-            <div class="icon" aria-hidden="true">⌨️</div>
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="6" width="20" height="12" rx="2"/>
+                <path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M8 14h8"/>
+              </svg>
+            </div>
             <h3>Mapeamento completo</h3>
             <p>Teclas e botões do mouse viram toques precisos nos controles do jogo.</p>
           </article>
           <article class="card">
-            <div class="icon" aria-hidden="true">🎯</div>
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="8"/>
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M12 2v2M12 20v2M2 12h2M20 12h2"/>
+              </svg>
+            </div>
             <h3>WASD e visão FPS</h3>
             <p>Analógico e câmera configuráveis para movimento e mira no estilo PC.</p>
           </article>
           <article class="card">
-            <div class="icon" aria-hidden="true">🖥️</div>
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="12" rx="2"/>
+                <path d="M8 20h8M12 16v4"/>
+              </svg>
+            </div>
             <h3>HUD flutuante</h3>
             <p>Overlay sobre o jogo com opacidade ajustável, sem atrapalhar a partida.</p>
           </article>
@@ -92,8 +116,11 @@
 
     <section id="como">
       <div class="container">
-        <h2 class="section-title">Como começar</h2>
-        <p class="section-sub">Requisitos claros. Sem enrolação.</p>
+        <div class="section-head">
+          <p class="section-kicker">Como funciona</p>
+          <h2 class="section-title">Como começar</h2>
+          <p class="section-sub">Requisitos claros. Sem enrolação.</p>
+        </div>
         <div class="panel">
           <div>
             <h3>No celular</h3>
@@ -116,24 +143,55 @@
       </div>
     </section>
 
-    
     <section id="guias">
       <div class="container">
-        <h2 class="section-title">Aprenda a usar</h2>
-        <p class="section-sub">Guias práticos: ativar o mapeador, macros Script e FAQ.</p>
+        <div class="section-head">
+          <p class="section-kicker">Guias</p>
+          <h2 class="section-title">Aprenda a usar</h2>
+          <p class="section-sub">Guias práticos: ativar o mapeador, macros Script e FAQ.</p>
+        </div>
         <div class="grid-3">
-          <a class="card" href="guia/ativar.html"><div class="icon">⚡</div><h3>Ativar o mapeador</h3><p>Shizuku, sobreposição e primeiros passos.</p></a>
-          <a class="card" href="guia/macros.html"><div class="icon">🎬</div><h3>Macros (Script)</h3><p>Tecla → sequência de toques e mira.</p></a>
-          <a class="card" href="guia/faq.html"><div class="icon">❓</div><h3>FAQ</h3><p>Tempo, permissões e problemas comuns.</p></a>
+          <a class="card" href="guia/ativar.html">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/>
+              </svg>
+            </div>
+            <h3>Ativar o mapeador</h3>
+            <p>Shizuku, sobreposição e primeiros passos.</p>
+          </a>
+          <a class="card" href="guia/macros.html">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="M8 12h8M12 8v8"/>
+              </svg>
+            </div>
+            <h3>Macros (Script)</h3>
+            <p>Tecla → sequência de toques e mira.</p>
+          </a>
+          <a class="card" href="guia/faq.html">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.25c-.7.4-1.1.9-1.1 1.75"/>
+                <path d="M12 17h.01"/>
+              </svg>
+            </div>
+            <h3>FAQ</h3>
+            <p>Tempo, permissões e problemas comuns.</p>
+          </a>
         </div>
       </div>
     </section>
 
     <section id="dicas">
       <div class="container">
-        <h2 class="section-title">Dicas</h2>
-        <p class="section-sub">Ajustes rápidos para jogar melhor no celular e no Samsung DeX.</p>
-        <div class="grid-3">
+        <div class="section-head">
+          <h2 class="section-title">Dicas</h2>
+          <p class="section-sub">Ajustes rápidos para jogar melhor no celular e no Samsung DeX.</p>
+        </div>
+        <div class="tips-grid">
           <article class="card tip-card">
             <div class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
@@ -166,16 +224,18 @@
             <p>Configure teclas em Atalhos para editar o HUD, abrir configurações, gravar macros ou enviar para o DeX sem sair do jogo.</p>
           </article>
         </div>
-        <article class="card tip-card tip-card-follow">
-          <div class="icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 21a9 9 0 1 1 9-9"/>
-              <path d="M12 12l4-3"/>
-              <path d="M21 12h-3"/>
-            </svg>
+        <article class="card tip-card tip-featured">
+          <div class="tip-featured-main">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21a9 9 0 1 1 9-9"/>
+                <path d="M12 12l4-3"/>
+                <path d="M21 12h-3"/>
+              </svg>
+            </div>
+            <h3>Mais Hz no Samsung DeX (HzUnlock)</h3>
+            <p>O Samsung DeX, por padrão, deixa o monitor externo em 60 Hz e segura os jogos nesse ritmo. No DeX com cabo, o <strong>HzUnlock</strong> libera a taxa de atualização do monitor e deixa apps e jogos rodarem acima de 60 FPS — até o que o monitor, o cabo/hub e cada jogo permitirem.</p>
           </div>
-          <h3>Mais Hz no Samsung DeX (HzUnlock)</h3>
-          <p>O Samsung DeX, por padrão, deixa o monitor externo em 60 Hz e segura os jogos nesse ritmo. No DeX com cabo, o <strong>HzUnlock</strong> libera a taxa de atualização do monitor e deixa apps e jogos rodarem acima de 60 FPS — até o que o monitor, o cabo/hub e cada jogo permitirem.</p>
           <div class="tip-note">
             <strong>Precauções</strong>
             <ul>
@@ -191,8 +251,11 @@
 
     <section id="planos">
       <div class="container">
-        <h2 class="section-title">Tempo do seu jeito</h2>
-        <p class="section-sub">Planos semanal, mensal, trimestral e anual. Também dá para ganhar +1 hora assistindo vídeo (com limite diário).</p>
+        <div class="section-head">
+          <p class="section-kicker">Planos</p>
+          <h2 class="section-title">Tempo do seu jeito</h2>
+          <p class="section-sub">Planos semanal, mensal, trimestral e anual. Também dá para ganhar +1 hora assistindo vídeo (com limite diário).</p>
+        </div>
         <div class="cta-band">
           <h2>Pronto para testar?</h2>
           <p>Baixe na Google Play e comece com 12 horas de teste.</p>
@@ -204,8 +267,8 @@
 
   <footer>
     <div class="container footer-inner">
-      <div>
-        <strong style="color:var(--text)">Sousa Santos Logic</strong><br />
+      <div class="footer-brand">
+        <strong>Sousa Santos Logic</strong><br />
         SS KeyMouse Pro · suporte@keymouse.com.br
       </div>
       <div class="footer-links">
@@ -217,5 +280,6 @@
       </div>
     </div>
   </footer>
+  <script src="site.js"></script>
 </body>
 </html>
