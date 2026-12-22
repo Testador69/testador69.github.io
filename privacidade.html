@@ -14,7 +14,16 @@
         <img src="assets/logo.svg" alt="" width="40" height="40" />
         <span>Sousa Santos Logic<small>SS KeyMouse Pro</small></span>
       </a>
-      <nav class="nav-links"><a href="index.html">Início</a></nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+      <nav class="nav-links" id="site-nav">
+        <a href="index.html">Início</a>
+        <a href="guia/">Guias</a>
+        <a href="exclusao-conta.html">Excluir conta</a>
+      </nav>
     </div>
   </header>
   <main class="legal-page">
@@ -68,5 +77,21 @@
       </article>
     </div>
   </main>
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Sousa Santos Logic</strong><br />
+        SS KeyMouse Pro · suporte@keymouse.com.br
+      </div>
+      <div class="footer-links">
+        <a href="guia/">Guias</a>
+        <a href="index.html#dicas">Dicas</a>
+        <a href="privacidade.html">Privacidade</a>
+        <a href="exclusao-conta.html">Excluir conta</a>
+        <a href="mailto:suporte@keymouse.com.br">Suporte</a>
+      </div>
+    </div>
+  </footer>
+  <script src="site.js"></script>
 </body>
 </html>
