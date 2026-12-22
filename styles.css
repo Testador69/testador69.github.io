@@ -118,7 +118,6 @@ section { padding: 3.25rem 0; }
 .section-title { margin: 0 0 .5rem; font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: -.02em; }
 .section-sub { color: var(--muted); margin: 0 0 1.75rem; max-width: 38rem; }
 .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
 .card {
   background: var(--card); border: 1px solid var(--card-border);
   border-radius: var(--radius); padding: 1.25rem 1.3rem; min-height: 100%;
@@ -133,6 +132,16 @@ section { padding: 3.25rem 0; }
 .tip-card p { line-height: 1.5; }
 .tip-card a { color: #67e8f9; text-decoration: underline; text-underline-offset: 2px; }
 .tip-card a:hover { color: #a5f3fc; }
+.tip-card-follow { margin-top: 1rem; }
+.tip-note {
+  margin-top: 1rem; padding: .9rem 1rem; border-radius: 12px;
+  background: rgba(139,92,246,.1); border: 1px solid rgba(139,92,246,.28);
+  color: #ddd6fe; font-size: .88rem;
+}
+.tip-note strong { display: block; margin-bottom: .45rem; color: #ede9fe; }
+.tip-note ul { margin: 0; padding-left: 1.15rem; }
+.tip-note li { margin: .4rem 0; color: #ddd6fe; }
+.tip-note a { color: #67e8f9; }
 .section-more { margin: 1.25rem 0 0; }
 .section-more a { color: #67e8f9; font-size: .92rem; }
 .section-more a:hover { color: #a5f3fc; }
@@ -171,7 +180,7 @@ footer {
 .legal-page .meta { color: var(--muted); margin-bottom: 1.2rem; }
 .legal-page a { color: #67e8f9; }
 @media (max-width: 880px) {
-  .hero-grid, .grid-3, .grid-2, .panel { grid-template-columns: 1fr; }
+  .hero-grid, .grid-3, .panel { grid-template-columns: 1fr; }
   .nav-links .hide-sm { display: none; }
 }
 
@@ -208,6 +217,8 @@ footer {
   background: rgba(139,92,246,.1); border: 1px solid rgba(139,92,246,.28);
   color: #ddd6fe; font-size: .92rem;
 }
+.guide-body .callout ul { margin: .5rem 0 0; padding-left: 1.15rem; }
+.guide-body .callout li { margin: .4rem 0; color: #ddd6fe; }
 .guide-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1.25rem; }
 @media (max-width: 880px) {
   .guide-layout { grid-template-columns: 1fr; }
